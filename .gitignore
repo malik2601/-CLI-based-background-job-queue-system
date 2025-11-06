@@ -1,0 +1,9 @@
+# Dependencies
+/node_modules/
+
+# Project-specific generated files
+/.queue/
+
+# OS-specific
+.DS_Store
+Thumbs.db
